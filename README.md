@@ -1,9 +1,9 @@
 ## ¨What Can I Do With My Stuff¨ Zine
-<img width="1435" height="1735" alt="1000016598" src="https://github.com/user-attachments/assets/cefb5ce4-0348-44e3-9c94-dfe3638ccf42" />
-<img width="1512" height="1333" alt="1000016599" src="https://github.com/user-attachments/assets/f4243402-42e0-4730-9410-9d79236695fb" />
-<img width="1516" height="1343" alt="1000016600" src="https://github.com/user-attachments/assets/b2374bf7-1bfb-438d-b50f-59a5da02b63f" />
-<img width="1514" height="1236" alt="1000016601" src="https://github.com/user-attachments/assets/8ba569a0-f192-4472-b817-bae4e30cba13" />
-<img width="1033" height="1374" alt="1000016602" src="https://github.com/user-attachments/assets/81917569-cf8f-4994-98ab-a6270d28e86f" />
+<img width="1435" alt="1000016598" src="https://github.com/user-attachments/assets/cefb5ce4-0348-44e3-9c94-dfe3638ccf42" />
+<img width="1512" alt="1000016599" src="https://github.com/user-attachments/assets/f4243402-42e0-4730-9410-9d79236695fb" />
+<img width="1516" alt="1000016600" src="https://github.com/user-attachments/assets/b2374bf7-1bfb-438d-b50f-59a5da02b63f" />
+<img width="1514" alt="1000016601" src="https://github.com/user-attachments/assets/8ba569a0-f192-4472-b817-bae4e30cba13" />
+<img width="1033" alt="1000016602" src="https://github.com/user-attachments/assets/81917569-cf8f-4994-98ab-a6270d28e86f" />
 
 
 
