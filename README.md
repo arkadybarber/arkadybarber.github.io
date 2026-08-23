@@ -1,4 +1,12 @@
 ## ¨What Can I Do With My Stuff¨ Zine
+<img width="2871" height="3472" alt="1000016598" src="https://github.com/user-attachments/assets/cefb5ce4-0348-44e3-9c94-dfe3638ccf42" />
+<img width="3025" height="2667" alt="1000016599" src="https://github.com/user-attachments/assets/f4243402-42e0-4730-9410-9d79236695fb" />
+<img width="3033" height="2687" alt="1000016600" src="https://github.com/user-attachments/assets/b2374bf7-1bfb-438d-b50f-59a5da02b63f" />
+<img width="3029" height="2478" alt="1000016601" src="https://github.com/user-attachments/assets/8ba569a0-f192-4472-b817-bae4e30cba13" />
+<img width="2066" height="2748" alt="1000016602" src="https://github.com/user-attachments/assets/81917569-cf8f-4994-98ab-a6270d28e86f" />
+
+
+
 
 
 ## To print copies of this zine.
